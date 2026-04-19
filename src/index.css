@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-white text-gray-900 dark:bg-gray-900 dark:text-white;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-white/20 dark:bg-gray-800/80 backdrop-blur-lg border border-white/20 dark:border-gray-600/50;
+  }
+
+  .glass-card {
+    @apply glass rounded-2xl shadow-xl;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-primary-600 hover:bg-primary-700 text-white font-medium rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-secondary-600 hover:bg-secondary-700 text-white font-medium rounded-xl transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5;
+  }
+
+  .option-card {
+    @apply glass-card p-6 cursor-pointer transition-all duration-200 hover:scale-105 hover:shadow-2xl hover:bg-white/30 dark:hover:bg-gray-700/60;
+  }
+
+  .option-selected {
+    @apply ring-2 ring-primary-400 ring-offset-2 ring-offset-white dark:ring-offset-gray-900;
+  }
+}
